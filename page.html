@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blockchain based file sharing system</title>
+    <link rel="stylesheet" href="page.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="topnav" id="myTopnav">
+        <button onclick="connectWallet()" class="connect-btn">Connect Wallet</button>
+        <div class="dropdown">
+          <button class="dropbtn">More 
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="dropdown-content">
+            <a href="#">About</a>
+            <a href="#">My Files</a>
+          </div>
+        </div> 
+        <a href="#">upload</a>
+        <a href="#">Home</a>
+        <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+      </div>
+    <div class="files">
+        <input type="file" id="fileInput">
+        <button onclick="encryptFile()">Encrypt & Download</button>
+
+        <input type="file" id="encryptedFileInput">
+        <button onclick="decryptFile()">Decrypt & Download</button>
+
+        <p id="status"></p>
+    </div>
+
+    <script src="page.js"></script>
+</body>
+</html>
